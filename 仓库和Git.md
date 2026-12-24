@@ -43,4 +43,6 @@ git merge origin/main
 ```
 `git fetch`把远程仓库的最新内容拉到 .git 里, `git merge origin/main`把 .git 里的克隆分支 origin/main 合并进当前所在的本地分支, 并自动生成一个提交. 
 
+合并后, 本地分支将会多出 .git 里的克隆分支 origin/main 在合并前比本地分支先进的提交.
+
 合并后, 本地分支更新, 若想让远程仓库的分支和本地分支同步, 那么还需要手动`git push`推送.
