@@ -1,2 +1,2 @@
 # git_practice
-用来练习git指令
+用来练习Git指令
