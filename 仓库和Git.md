@@ -21,7 +21,7 @@ Git 会做几件事：
 1. 在电脑上新建一个名为 git_practice 的文件夹（与由链接找到的属于用户 XBMZ666 的名为 git_practice 的仓库同名）, 即本地仓库.
 2. 把由链接找到的名为 git_practice 的仓库里的所有文件下载到 git_practice 里.
 3. 把整个提交历史也带下来.
-4. 自动把这个文件夹（本地仓库）和 GitHub 上的远程仓库关联起来, 并默认给远程仓库一个别名 origin.
+4. 自动把这个文件夹（本地仓库）和 GitHub 上的远程仓库关联起来, 并默认给远程仓库一个别名 origin（实际上是给远程仓库的链接起一个别名 origin）.
 5. 默认切换到 main 分支.
 
 ## 本地仓库建立分支
@@ -33,6 +33,18 @@ Git 会做几件事：
 
 比如先后执行：`git switch -c dev`和`git push -u origin dev`. 这里的 -u 表示把本地仓库的分支 dev 和远程的 origin/dev 绑定起来. 执行后, GitHub 上就会出现 dev 分支, 和本地同步, 以后想把本地的 dev 分支推送到 GitHub, 由于已经建立了跟踪关系, 所以执行`git push origin dev`或直接执行`git push`即可.
 
+## 查看本地仓库的远程仓库
+`git remote -v`可以查看：当前所在的本地仓库, 其关联了哪些远程仓库（的地址）？远程仓库的地址别名是？
+
+如果本地仓库是由某个远程仓库克隆得到, 而这个远程仓库又是fork其他用户的远程仓库得到的, 那么输入`git remote -v`后显示的远程仓库不仅有 origin, 还有 upstream.
+
+`git remote remove origin`结合`git remote add origin 新地址`, 可以先断开本地仓库与原远程仓库的联系, 再让本地仓库关联新的远程仓库.
+
+## 查看所在的本地仓库状态
+`git status`查看当前正处于本地仓库的哪个分支……
+
+## 查看所在的本地仓库的当前分支的提交历史
+`git log`
 
 ## 合并分支
 `git fetch`把远程仓库的最新内容拉到 .git 里, 相当于克隆了远程仓库的分支. `git merge`把 .git 里的克隆分支合并到本地分支, 并自动生成一个提交.
