@@ -1,4 +1,4 @@
-# 仓库和git
+# 仓库和Git
 
 ## 仓库
 在 GitHub 中的仓库, 可以被视为受 Git 特殊管理, 装有若干个文件、文件夹的**目录**或**文件夹**.
@@ -13,9 +13,9 @@
 ```bash
 git clone http://github.com/XBMZ666/git_practice.git
 ```
-Git会做几件事：
-1. 在电脑上新建一个名为 git_practice 的文件夹, 即本地仓库.
-2. 把仓库里的所有文件下载到 git_practice 里.
+Git 会做几件事：
+1. 在电脑上新建一个名为 git_practice 的文件夹（与由链接找到的属于用户 XBMZ666 的名为 git_practice 的仓库同名）, 即本地仓库.
+2. 把由链接找到的名为 git_practice 的仓库里的所有文件下载到 git_practice 里.
 3. 把整个提交历史也带下来.
 4. 自动把这个文件夹（本地仓库）和 GitHub 上的远程仓库关联起来, 并默认给远程仓库一个别名 origin.
 5. 默认切换到 main 分支.
